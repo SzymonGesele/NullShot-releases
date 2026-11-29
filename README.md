@@ -55,23 +55,39 @@
 <table>
   <tr>
     <td width="50%"><img src=".github/media/capture.webp" alt="Area capture with the exact pixel size and the capture toolbar"></td>
-    <td width="50%"><img src=".github/media/markup.webp" alt="The markup editor with arrows, a box and numbered steps"></td>
+    <td width="50%"><img src=".github/media/markup.webp" alt="The markup editor with numbered steps, an arrow, a box, a blacked-out value and the version switch"></td>
   </tr>
   <tr>
-    <td align="center">Capture any part of the screen</td>
-    <td align="center">Mark it up</td>
+    <td align="center"><b>Capture any part of the screen</b></td>
+    <td align="center"><b>Mark it up, and change it later</b><br>Edits save themselves, with versions like EN and DE</td>
   </tr>
   <tr>
-    <td width="50%"><img src=".github/media/video-editor.webp" alt="The video editor with layers, captions and the camera on its own track"></td>
+    <td width="50%"><img src=".github/media/video-editor.webp" alt="The video editor with layers for text, pictures, camera, zoom, clip, captions and microphone"></td>
+    <td width="50%"><img src=".github/media/captions.webp" alt="The Speech tab with automatic captions in eight looks and an editable transcript"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Edit the video in layers</b><br>Cut, speed, zoom, texts, pictures and the camera on its own track</td>
+    <td align="center"><b>Captions in eight looks</b><br>Heard from your voice, every word editable, .srt and .vtt</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src=".github/media/camera.webp" alt="Camera bubbles in a circle and a wide shape next to the camera style panel"></td>
+    <td width="50%"><img src=".github/media/waiting.webp" alt="The quick access card, the waiting card with the ghost and the Try again card"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Style your camera before you record</b><br>Shapes, sizes, blur, ready scenes or your own logo</td>
+    <td align="center"><b>Always know what is happening</b><br>A card while a recording finishes, and Try again if it fails</td>
+  </tr>
+  <tr>
     <td width="50%"><img src=".github/media/share.webp" alt="The share panel with chat apps and Upload and copy link"></td>
+    <td width="50%"><img src=".github/media/history.webp" alt="The history window with saved-edit badges and EN, PL and DE version chips"></td>
   </tr>
   <tr>
-    <td align="center">Record, edit and caption</td>
-    <td align="center">Share or get a link</td>
+    <td align="center"><b>Share or get a link</b></td>
+    <td align="center"><b>Everything you captured, easy to find</b><br>Search the text in images, open any saved version</td>
   </tr>
 </table>
 
-<p align="center"><img src=".github/media/history.webp" width="620" alt="The history window searching captures by the text inside them"><br>Find any capture by the text inside it</p>
+<p align="center"><img src=".github/media/addons.webp" width="720" alt="Settings, Add-ons, with the optional ElevenLabs voice translation"><br><b>Optional add-ons</b>: translate the voice of a recording with your own ElevenLabs key</p>
 
 ## Requirements
 
@@ -84,6 +100,8 @@
 2. Open it and double-click **NullShot**. It copies itself into Applications and opens from there.
 3. In the welcome window, click **Open System Settings** and turn on NullShot under **Privacy & Security > Screen & System Audio Recording**, then click **Relaunch**.
 4. Optional: let NullShot take over Cmd+Shift+3, 4 and 5 during setup, so the usual shortcuts open NullShot.
+
+<p align="center"><img src=".github/media/welcome.webp" width="720" alt="The welcome window: allow screen recording, take over the screenshot shortcuts, launch at login"></p>
 
 NullShot lives in the menu bar and has no Dock icon.
 
